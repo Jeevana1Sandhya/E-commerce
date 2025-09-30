@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Roboto', serif;
+}
+
+.container{
+    margin: 20px 30px 0px; 
+}
+
+.container nav{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.container nav a{
+    text-decoration: none;
+    color: #555;
+    font-size: 16px;
+    margin-right: 20px;
+}
+
+.container nav img{
+    margin-right: 25px;
+}
+
+.small-container{
+    max-width: 1080px;
+    margin-top: 100px;
+    margin-right:auto;
+    margin-left: auto;
+    padding-right: 25px;
+    padding-left: 25px;
+    align-items: center;
+
+    .totalprice{
+        display: flex;
+        justify-content: flex-end;
+    
+        table{
+            width: 100%; 
+            border-top: 3px solid #ff523b;
+            max-width: 350px;
+    
+            tbody{
+                display: table-row-group;
+                vertical-align: middle;
+            }
+    
+            td:first-child{
+                padding: 10px 5px;
+                text-align: left;
+            }
+            td:last-child{
+                padding: 10px 5px;
+                text-align: right;
+            }
+        }
+
+        button{
+            color: #fff;
+            background-color: #ff523b;
+            border-radius: 30px;
+            border:none;
+            padding: 10px 30px;
+            font-size: 16px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+            transition: background 0.5s;
+        }
+
+        button:hover{
+            cursor: pointer;
+            background-color: #563434;
+        }
+        
+    }
+
+    table{ 
+        width: 100%;
+        border-collapse: collapse;
+        tr th{
+            background-color: #ff523b;
+            color: #fff; 
+            text-align: left;
+            padding: 5px;
+            font-weight: 400;
+
+            th:nth-child(3){
+                float: right;
+                text-align: right;
+            }
+        }
+
+
+        .cartcard{
+            display:flex;
+            flex-wrap: wrap;
+            max-width: 640px;
+            gap: 10px;
+            padding: 10px 5px;
+
+            img{
+                flex-basis: 20%;
+                max-width: 80px;
+            }
+
+            .cartcard-content{
+                p,small{
+                    color: #555;
+                }
+
+                p{
+                    display: block;
+                    font-size: 16px;
+                }
+
+                small{
+                    font-size: 14px;
+                }
+
+                a{
+                    text-decoration: none;
+                    color: #ff523b;
+                    font-size: 12px;
+                    display: block;
+                    margin-top: 4px;
+                }
+            }
+        }
+
+        .input1{
+            padding: 10px 5px;
+            max-width: 179px;
+
+            input{
+                width: 40px;
+                height: 30px;
+                padding: 5px;
+            }
+        } 
+
+        td>p{
+            text-align: right;
+            padding: 10px 5px;
+        }
+
+
+    }
+}
+
+
+.footer{
+    max-width: 1380px;
+    background-color: #222831;
+    padding: 60px 0 20px;
+    margin-top: 75px;
+
+    .cards{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-around; 
+        
+        .card1{
+            flex-basis: 30%;
+            min-width: 250px;
+            margin-bottom: 20px;
+
+            img{
+                filter: brightness(1.1);
+                width: 140px;
+                margin: 5px 0px;
+                transition: transform 0.5s;
+            }
+
+            img:hover{
+                transform: translateY(-5px);
+            }
+        }
+        
+        h4{
+            color: #ff523b;
+            font-size: 16.38px;
+            margin: 0 0 20px;
+            font-weight: 500;
+        }
+
+        p{
+            color: #fff;
+            margin: 15px 0px;
+            font-size: 14px;
+        }
+
+        .card2,.card3{
+            min-width: 250px;
+            margin-bottom: 20px;
+            text-align: center;
+
+            p:hover{
+                color: #ff523b;
+                cursor: pointer;
+            }
+        }
+
+    }
+}
